@@ -3,7 +3,7 @@ AWS Service Broker Documentation
 Documentation for the AWS Service Broker on RedHat OpenShift Container Platform.
 
 ### Topics
-* [Getting Started With OCP and the AWS Service Broker](https://github.com/awslabs/docs/blob/master/getting-started.md)
+* [Getting Started With OCP and the AWS Service Broker](https://github.com/awslabs/aws-servicebroker-documentation/blob/master/getting-started.md)
 * [AWS Service Broker Overview](https://github.com/awslabs/aws-servicebroker-documentation/blob/master/Overview.md)
 * [FAQ](https://github.com/awslabs/aws-servicebroker-documentation/blob/master/FAQ.md)
 * [Troubleshooting](https://github.com/awslabs/aws-servicebroker-documentation/blob/master/Troubleshooting.md)
