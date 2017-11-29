@@ -10,7 +10,7 @@ Documentation for the AWS Service Broker on RedHat OpenShift Container Platform.
 
 
 ### Available AWS Services
-* [Amazon Athena](https://github.com/awslabs/aws-servicebroker-athena-apb)
+* [Amazon Athena](https://github.com/awslabs/aws-servicebroker-athena)
 * [Amazon DynamoDB](https://github.com/awslabs/aws-servicebroker-dynamodb)
 * [Amazon ElastiCache](https://github.com/awslabs/aws-servicebroker-elasticache)
 * [Amazon EMR](https://github.com/awslabs/aws-servicebroker-emr)
